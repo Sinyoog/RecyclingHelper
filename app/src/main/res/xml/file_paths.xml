@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- app/src/main/res/xml/file_paths.xml -->
+<!-- FileProvider를 위한 파일 경로 설정 -->
+
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 앱 내부 저장소의 캐시 디렉토리 -->
+    <cache-path name="cache" path="." />
+    
+    <!-- 앱 내부 저장소의 files 디렉토리 -->
+    <files-path name="files" path="." />
+    
+    <!-- 외부 저장소의 앱 전용 디렉토리 -->
+    <external-files-path name="external_files" path="." />
+    
+    <!-- 외부 저장소의 앱 전용 캐시 디렉토리 -->
+    <external-cache-path name="external_cache" path="." />
+    
+    <!-- 사진 저장용 -->
+    <external-files-path name="pictures" path="Pictures/" />
+</paths>

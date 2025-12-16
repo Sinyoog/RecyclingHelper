@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- app/src/main/res/xml/network_security_config.xml -->
+<!-- 네트워크 보안 설정 -->
+
+<network-security-config>
+    <!-- Release 빌드에서는 HTTPS만 허용 -->
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+    
+    <!-- Debug 빌드를 위한 localhost 허용 (개발용) -->
+    <!-- 실제 배포 시에는 제거하거나 주석 처리 -->
+    <!--
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">localhost</domain>
+        <domain includeSubdomains="true">10.0.2.2</domain>
+    </domain-config>
+    -->
+</network-security-config>

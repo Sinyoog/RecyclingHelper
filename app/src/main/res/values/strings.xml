@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- app/src/main/res/values/strings.xml -->
+<!-- 앱에서 사용할 문자열 리소스 -->
+
+<resources>
+    <!-- App Name -->
+    <string name="app_name">재활용 도우미</string>
+    
+    <!-- Main Screen -->
+    <string name="main_title">재활용 도우미</string>
+    <string name="mode_general">일반 모드</string>
+    <string name="mode_expert">전문가 모드</string>
+    <string name="take_photo">사진을 찍어 물류를 확인하세요</string>
+    <string name="camera_button">촬영</string>
+    
+    <!-- Camera Screen -->
+    <string name="camera_permission_required">카메라 권한이 필요합니다</string>
+    <string name="camera_permission_denied">카메라 권한이 거부되었습니다. 설정에서 권한을 허용해주세요.</string>
+    <string name="go_to_settings">설정으로 이동</string>
+    <string name="capture">촬영</string>
+    <string name="gallery">갤러리</string>
+    
+    <!-- Analysis Screen -->
+    <string name="analyzing">분석 중…</string>
+    <string name="ai_analyzing">AI가 분석중입니다…</string>
+    <string name="please_wait">잠시만 기다려주세요</string>
+    
+    <!-- Result Screen -->
+    <string name="results">결과</string>
+    <string name="result_title">결과 화면</string>
+    <string name="detail_button">자세히 보기</string>
+    <string name="retry_button">재촬영</string>
+    <string name="save_button">저장</string>
+    <string name="no_items_detected">감지된 항목이 없습니다</string>
+    
+    <!-- Result Screen - General Mode -->
+    <string name="general_mode_result">결과 (일반 모드)</string>
+    
+    <!-- Result Screen - Expert Mode -->
+    <string name="expert_mode_result">결과 화면 (전문가 모드)</string>
+    <string name="confidence">정확도: %1$d%%</string>
+    
+    <!-- Detail Screen -->
+    <string name="detailed_results">상세 결과</string>
+    <string name="disposal_method">배출 방법</string>
+    <string name="alternative_candidates">다른 후보</string>
+    <string name="save_results">결과 저장</string>
+    <string name="result_saved">결과가 저장되었습니다</string>
+    
+    <!-- Search Screen -->
+    <string name="search">검색</string>
+    <string name="search_hint">품목을 검색하세요</string>
+    <string name="recent_searches">최근 검색</string>
+    <string name="popular_searches">인기 검색</string>
+    <string name="no_search_results">검색 결과가 없습니다</string>
+    <string name="clear_search_history">검색 기록 삭제</string>
+    
+    <!-- Statistics Screen -->
+    <string name="statistics">통계</string>
+    <string name="weekly">주간</string>
+    <string name="monthly">월간</string>
+    <string name="no_statistics">저장된 통계가 없습니다</string>
+    <string name="statistics_disclaimer">※ 통계는 저장된 샘플을 기반으로 합니다</string>
+    <string name="total_items">총 %1$d개 항목</string>
+    
+    <!-- Settings Screen -->
+    <string name="settings">설정</string>
+    <string name="select_region">지역 선택</string>
+    <string name="region">지역</string>
+    <string name="app_version">앱 버전</string>
+    <string name="about">정보</string>
+    <string name="privacy_policy">개인정보 처리방침</string>
+    <string name="terms_of_service">이용약관</string>
+    
+    <!-- Categories -->
+    <string name="category_plastic">플라스틱</string>
+    <string name="category_paper">종이</string>
+    <string name="category_glass">유리</string>
+    <string name="category_metal">금속</string>
+    <string name="category_food">음식물</string>
+    <string name="category_general">일반쓰레기</string>
+    <string name="category_vinyl">비닐</string>
+    <string name="category_can">캔</string>
+    <string name="category_pet_bottle">페트병</string>
+    <string name="category_plastic_container">플라스틱 용기</string>
+    <string name="category_paper_cup">종이컵</string>
+    
+    <!-- Items -->
+    <string name="item_pet_bottle">PET 병</string>
+    <string name="item_label">라벨</string>
+    <string name="item_cap">뚜껑</string>
+    <string name="item_plastic_bag">비닐봉지</string>
+    <string name="item_food_delivery_container">배달 용기</string>
+    <string name="item_milk_carton">우유팩</string>
+    
+    <!-- Disposal Methods -->
+    <string name="disposal_plastic">플라스틱류로 배출</string>
+    <string name="disposal_general_waste">일반쓰레기로 배출</string>
+    <string name="disposal_paper">종이류로 배출</string>
+    <string name="disposal_empty_contents">내용물을 비우세요</string>
+    <string name="disposal_remove_label">라벨을 제거하세요</string>
+    <string name="disposal_compress">압축해서 배출하세요</string>
+    <string name="disposal_clean">깨끗이 씻어주세요</string>
+    <string name="disposal_separate_cap">뚜껑을 분리하세요</string>
+    <string name="disposal_recycle_with_plastic">플라스틱류와 함께 배출</string>
+    
+    <!-- Common -->
+    <string name="ok">확인</string>
+    <string name="cancel">취소</string>
+    <string name="close">닫기</string>
+    <string name="back">뒤로</string>
+    <string name="home">홈</string>
+    <string name="loading">로딩 중…</string>
+    <string name="error">오류</string>
+    <string name="retry">재시도</string>
+    <string name="delete">삭제</string>
+    <string name="edit">수정</string>
+    <string name="save">저장</string>
+    
+    <!-- Error Messages -->
+    <string name="error_camera">카메라를 사용할 수 없습니다</string>
+    <string name="error_network">네트워크 연결을 확인해주세요</string>
+    <string name="error_analysis_failed">분석에 실패했습니다</string>
+    <string name="error_unknown">알 수 없는 오류가 발생했습니다</string>
+    <string name="error_no_image">이미지를 선택해주세요</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">홈</string>
+    <string name="nav_statistics">통계</string>
+    <string name="nav_settings">설정</string>
+    
+    <!-- Permissions -->
+    <string name="permission_camera_rationale">재활용 품목을 촬영하려면 카메라 권한이 필요합니다.</string>
+    <string name="permission_storage_rationale">갤러리에서 사진을 선택하려면 저장소 권한이 필요합니다.</string>
+    
+    <!-- Confidence Levels -->
+    <string name="confidence_high">높음</string>
+    <string name="confidence_medium">보통</string>
+    <string name="confidence_low">낮음</string>
+</resources>
