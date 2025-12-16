@@ -216,3 +216,6 @@ cd RecyclingHelper
 - `SearchScreen`: 검색 화면
 - `StatisticsScreen`: 통계 화면
 - `SettingsScreen`: 설정 화면
+
+- ### 동영상
+- ![KakaoTalk_20251217_030032316-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/0f1e3b2f-2975-46e6-a94c-e86bb89f0328)
